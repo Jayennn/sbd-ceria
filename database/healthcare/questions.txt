@@ -1,0 +1,30 @@
+-- 1. Display all patient names.
+-- 2. Display all doctor names.
+-- 3. Display all medicine names.
+-- 4. Display all examination records.
+-- 5. Display examinations conducted after '2025-06-02'.
+-- 6. Display patient names and their diagnoses.
+-- 7. Display doctor names and examination dates.
+-- 8. Display patient names and the doctors who examined them.
+-- 9. Display patient names, doctor names, and diagnoses.
+-- 10. Display patient names and medicines prescribed to them.
+-- 11. Display doctor names and medicines they prescribed.
+-- 12. Display complete prescription details including patient, doctor, diagnosis, and medicine.
+-- 13. Count the total number of patients.
+-- 14. Count the total number of doctors.
+-- 15. Count the total number of examinations.
+-- 16. Count the total number of prescriptions.
+-- 17. Count the number of medicines available.
+-- 18. Display each doctor and the number of examinations they conducted.
+-- 19. Display each patient and the number of examinations they received.
+-- 20. Display each medicine and the number of times it was prescribed.
+-- 21. Display each diagnosis and the number of patients diagnosed with it.
+-- 22. Display each doctor and the number of prescriptions they issued.
+-- 23. Display doctors who conducted more than 1 examination.
+-- 24. Display medicines prescribed more than 2 times.
+-- 25. Display patients who received more than 1 prescribed medicine.
+-- 26. Display diagnoses associated with more than 2 prescriptions.
+-- 27. Display medicines prescribed more frequently than the average prescription count of all medicines.
+-- 28. Display doctors who conducted more examinations than the average number of examinations per doctor.
+-- 29. Display the most frequently prescribed medicine.
+-- 30. Display the doctor who issued the highest number of prescriptions.

@@ -1,0 +1,30 @@
+-- 1. Display all customer names.
+-- 2. Display all book titles and prices.
+-- 3. Display books with a price greater than 300000.
+-- 4. Display books published after 2020.
+-- 5. Display all transactions ordered by transaction_date.
+-- 6. Display customer names and transaction dates.
+-- 7. Display customer names and book titles they purchased.
+-- 8. Display customer names, book titles, and quantities purchased.
+-- 9. Display customer names, addresses, and purchased book titles.
+-- 10. Display all transaction details including customer name, book title, quantity, and total_price.
+-- 11. Count the total number of customers.
+-- 12. Find the average book price.
+-- 13. Find the total revenue from all transactions.
+-- 14. Find the total quantity of books sold.
+-- 15. Find the highest book price and the lowest book price.
+-- 16. Display each customer and the number of transactions they made.
+-- 17. Display each customer and their total spending.
+-- 18. Display each book and the total quantity sold.
+-- 19. Display each author and the average price of their books.
+-- 20. Display each publication year and the number of books published.
+-- 21. Display customers whose total spending exceeds 700000.
+-- 22. Display books whose total quantity sold exceeds 2.
+-- 23. Display customers who made more than 1 transaction.
+-- 24. Display authors whose average book price exceeds 300000.
+-- 25. Display books with prices above the average book price.
+-- 26. Display customers whose total spending is above the average customer spending.
+-- 27. Display the most expensive book using a subquery.
+-- 28. Display the customer with the highest total spending.
+-- 29. Display the best-selling book (highest quantity sold).
+-- 30. Display customers who purchased both 'Database Systems' and 'Learning SQL'.

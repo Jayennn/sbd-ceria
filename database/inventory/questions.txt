@@ -1,0 +1,30 @@
+-- 1. Display all item names.
+-- 2. Display all item names and their current stock.
+-- 3. Display all item types.
+-- 4. Display items with stock greater than 30.
+-- 5. Display incoming logs ordered by incoming_date.
+-- 6. Display item names and their item type names.
+-- 7. Display item names and quantities received.
+-- 8. Display item names and quantities issued.
+-- 9. Display item names, source agencies, and quantities received.
+-- 10. Display item names, destination agencies, and quantities issued.
+-- 11. Display complete incoming transaction details including item name, item type, quantity received, and warehouse.
+-- 12. Display complete outgoing transaction details including item name, item type, quantity issued, and warehouse.
+-- 13. Count the total number of item types.
+-- 14. Count the total number of items.
+-- 15. Count the total number of incoming transactions.
+-- 16. Count the total number of outgoing transactions.
+-- 17. Find the total quantity of incoming items.
+-- 18. Find the total quantity of outgoing items.
+-- 19. Display each item type and the number of items belonging to it.
+-- 20. Display each item and the total quantity received.
+-- 21. Display each item and the total quantity issued.
+-- 22. Display each warehouse and the number of incoming transactions recorded.
+-- 23. Display each warehouse and the number of outgoing transactions recorded.
+-- 24. Display item types that contain more than 1 item.
+-- 25. Display items whose total quantity received exceeds 20.
+-- 26. Display items whose total quantity issued exceeds 5.
+-- 27. Display items whose stock is above the average stock of all items.
+-- 28. Display items whose total quantity received is above the average quantity received across all items.
+-- 29. Display the item with the highest total quantity received.
+-- 30. Display the item with the highest total quantity issued.

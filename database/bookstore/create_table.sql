@@ -25,6 +25,6 @@ CREATE TABLE transactions (
     quantity INT,
     total_price DECIMAL(10,2),
 
-    FOREIGN KEY (customer_id)REFERENCES customers(id),
+    FOREIGN KEY (customer_id) REFERENCES customers(id),
     FOREIGN KEY (book_id) REFERENCES books(id)
 );

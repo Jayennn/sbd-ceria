@@ -1,3 +1,3 @@
 USE db_inventory;
 
-SELECT * FROM items;
+SELECT i.stock FROM items AS i;

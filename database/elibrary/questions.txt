@@ -1,0 +1,30 @@
+-- 1. Display all category names.
+-- 2. Display all book titles and prices.
+-- 3. Display books with a price greater than 400000.
+-- 4. Display books with stock less than 20.
+-- 5. Display customer names and email addresses.
+-- 6. Display all transactions ordered by transaction_date.
+-- 7. Display book titles and their category names.
+-- 8. Display customer names and transaction dates.
+-- 9. Display customer names and purchased book titles.
+-- 10. Display customer names, book titles, and quantities purchased.
+-- 11. Display all transaction details including customer name, book title, quantity, and subtotal.
+-- 12. Display all books purchased by John Doe.
+-- 13. Display customers who purchased 'Learning SQL'.
+-- 14. Count the total number of books.
+-- 15. Count the total number of customers.
+-- 16. Find the average book price.
+-- 17. Find the total revenue generated from all sales.
+-- 18. Find the total quantity of books sold.
+-- 19. Display each category and the number of books in that category.
+-- 20. Display each customer and the number of transactions they made.
+-- 21. Display each customer and their total spending.
+-- 22. Display each book and the total quantity sold.
+-- 23. Display each author and the total revenue generated from their books.
+-- 24. Display categories that contain more than 1 book.
+-- 25. Display customers whose total spending exceeds 1000000.
+-- 26. Display books whose total quantity sold exceeds 2.
+-- 27. Display books with prices above the average book price.
+-- 28. Display customers whose total spending is above the average customer spending.
+-- 29. Display the best-selling book (highest quantity sold).
+-- 30. Display the customer with the highest total spending.
